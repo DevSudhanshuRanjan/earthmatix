@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 33% 96%; /* #FAF9F6 Warm Off-White */
+    --foreground: 142 33% 16%; /* #1c3624 Dark Forest Green */
+    --accent: 38 60% 65%; /* #dcb56c Soft Gold */
+    --accent-foreground: 0 0% 100%;
+    --secondary: 142 33% 16%; /* Same Dark Green */
+    --secondary-foreground: 43 33% 96%;
+    --border: 43 15% 85%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
