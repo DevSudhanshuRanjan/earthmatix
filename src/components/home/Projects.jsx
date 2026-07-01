@@ -13,7 +13,7 @@ const projects = [
       { label: '5,200 Sq.Ft Estate', icon: '📐' },
       { label: '4 Luxury Suites', icon: '🛏️' }
     ],
-    image: '/src/assets/Niramayah.png',
+    image: '/assets/Niramayah.png',
     link: '/niramayah'
   },
   {
@@ -23,7 +23,7 @@ const projects = [
       { label: '2,800 Sq.Ft Villa', icon: '📐' },
       { label: 'Wraparound Heated Deck', icon: '🔥' }
     ],
-    image: '/src/assets/Pines.jpeg',
+    image: '/assets/Pines.jpeg',
     link: '/the-pines-basot'
   }
 ];

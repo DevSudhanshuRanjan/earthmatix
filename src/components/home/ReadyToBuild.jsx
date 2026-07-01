@@ -10,7 +10,7 @@ export const ReadyToBuild = () => {
       {/* Brick SVG Full Width Background */}
       <div 
         className="absolute inset-0 pointer-events-none bg-repeat"
-        style={{ backgroundImage: `url('/src/assets/brick_bg.svg')`, backgroundSize: '1200px', opacity: 0.8 }}
+        style={{ backgroundImage: `url('/assets/brick_bg.svg')`, backgroundSize: '1200px', opacity: 0.8 }}
       />
       
       {/* White floating card */}

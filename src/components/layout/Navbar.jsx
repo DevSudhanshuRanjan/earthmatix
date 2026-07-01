@@ -18,7 +18,7 @@ export const Navbar = () => {
     <StaggeredMenu 
       items={menuItems}
       socialItems={socialItems}
-      logoUrl="/src/assets/EARTHMATIX_LOGO_small.png"
+      logoUrl="/assets/EARTHMATIX_LOGO_small.png"
       accentColor="#D4AF37"
       menuButtonColor="#111111"
       openMenuButtonColor="#111111"

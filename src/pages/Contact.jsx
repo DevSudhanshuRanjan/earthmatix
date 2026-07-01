@@ -43,7 +43,7 @@ export const Contact = () => {
             <div className="bg-foreground/[0.02] border border-foreground/10 p-8 md:p-12 rounded-sm shadow-xl relative overflow-hidden">
               <div 
                 className="absolute inset-0 opacity-[0.03] pointer-events-none mix-blend-multiply bg-repeat"
-                style={{ backgroundImage: `url('/src/assets/brick_bg.svg')`, backgroundSize: '200px' }}
+                style={{ backgroundImage: `url('/assets/brick_bg.svg')`, backgroundSize: '200px' }}
               />
               <form className="relative z-10 space-y-6" onSubmit={(e) => e.preventDefault()}>
                 <div>

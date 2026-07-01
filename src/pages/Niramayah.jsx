@@ -34,7 +34,7 @@ export const Niramayah = () => {
       <section className="relative w-full h-[70vh] md:h-[80vh] overflow-hidden bg-[#111]">
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60"
-          style={{ backgroundImage: `url('/src/assets/Niramayah.png')` }}
+          style={{ backgroundImage: `url('/assets/Niramayah.png')` }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-black/40 to-transparent" />
         

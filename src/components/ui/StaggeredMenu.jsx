@@ -9,7 +9,7 @@ export const StaggeredMenu = ({
   displaySocials = true,
   displayItemNumbering = true,
   className,
-  logoUrl = '/src/assets/logos/reactbits-gh-white.svg',
+  logoUrl = '/assets/logos/reactbits-gh-white.svg',
   menuButtonColor = '#fff',
   openMenuButtonColor = "#fff",
   changeMenuColorOnOpen = true,
@@ -430,7 +430,7 @@ export const StaggeredMenu = ({
           <div className="sm-logo flex justify-center items-center select-none pointer-events-auto" aria-label="Logo">
             <a href="/" className="flex items-center gap-3">
               <img
-                src={logoUrl || '/src/assets/EARTHMATIX_LOGO.png'}
+                src={logoUrl || '/assets/EARTHMATIX_LOGO.png'}
                 alt="Earthmatix Logo"
                 className="sm-logo-img block h-8 w-auto object-contain transition-transform hover:scale-105"
                 draggable={false}

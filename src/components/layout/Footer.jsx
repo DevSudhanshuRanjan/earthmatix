@@ -7,7 +7,7 @@ export const Footer = () => {
       {/* Background SVG graphic - Right aligned, fully visible */}
       <div 
         className="absolute right-0 top-0 bottom-0 w-1/2 md:w-[40%] pointer-events-none bg-no-repeat bg-right bg-contain opacity-40"
-        style={{ backgroundImage: `url('/src/assets/footer_bg_image.svg')` }}
+        style={{ backgroundImage: `url('/assets/footer_bg_image.svg')` }}
       />
       
       <Container className="relative z-10 max-w-7xl mx-auto">
@@ -18,7 +18,7 @@ export const Footer = () => {
             <div className="mb-16 lg:mb-0 pt-2 flex flex-col items-start">
               <a href="/" className="flex flex-col items-start gap-6 hover:opacity-90 transition-opacity">
                 <img 
-                  src="/src/assets/EARTHMATIX_LOGO_small.png" 
+                  src="/assets/EARTHMATIX_LOGO_small.png" 
                   alt="Earthmatix Logo" 
                   className="h-24 md:h-32 object-contain brightness-0 invert" 
                 />

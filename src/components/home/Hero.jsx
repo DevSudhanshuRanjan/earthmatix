@@ -53,7 +53,7 @@ export const Hero = () => {
             style={{ 
               top: '10%', 
               bottom: '10%', 
-              backgroundImage: `url('/src/assets/brick_bg.svg')`, 
+              backgroundImage: `url('/assets/brick_bg.svg')`, 
               backgroundSize: '1200px', 
               opacity: 0.8 
             }}
@@ -61,7 +61,7 @@ export const Hero = () => {
           
           <div ref={imageRef} className="relative w-full aspect-video rounded-md overflow-hidden shadow-2xl">
             <video 
-              src="/src/assets/hero-video.mp4" 
+              src="/assets/hero-video.mp4" 
               autoPlay 
               loop 
               muted 
